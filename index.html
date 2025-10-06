@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CyberGuard - Your Digital Shield</title>
+    <link href="https://cdn.jsdelivr.net/npm/[email protected]/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">🛡️ CyberGuard</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#features">Features</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#tools">Tools</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#signup">Sign Up</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="container text-center">
+            <h1 class="hero-title">Your <span class="text-gradient">Digital Shield</span> is Here</h1>
+            <p class="hero-subtitle">Advanced cybersecurity protection with real-time threat monitoring, vulnerability scanning, and dark web surveillance.</p>
+            <a href="#signup" class="cta-button">Start Protecting Yourself Today</a>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features-section py-5">
+        <div class="container">
+            <h2 class="section-title text-center mb-5">Why Choose CyberGuard?</h2>
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <div class="feature-card">
+                        <div class="feature-icon">🔒</div>
+                        <h4>Real-Time Protection</h4>
+                        <p>24/7 monitoring against emerging threats and zero-day vulnerabilities.</p>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="feature-card">
+                        <div class="feature-icon">⚡</div>
+                        <h4>Lightning Fast Scans</h4>
+                        <p>Complete system analysis in under 60 seconds with detailed reports.</p>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="feature-card">
+                        <div class="feature-icon">🌐</div>
+                        <h4>Dark Web Monitoring</h4>
+                        <p>We track leaked credentials and alert you immediately.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tools Section -->
+    <section id="tools" class="tools-section py-5 bg-light">
+        <div class="container">
+            <h2 class="section-title text-center mb-5">Security Tools</h2>
+            <div class="row">
+                <div class="col-md-6 mb-4">
+                    <div class="tool-card">
+                        <h4>Password Strength Analyzer</h4>
+                        <input type="password" class="form-control mb-3" id="passwordInput" placeholder="Test your password">
+                        <div class="password-strength-bar">
+                            <div class="strength-indicator" id="strengthIndicator"></div>
+                        </div>
+                        <p class="strength-text" id="strengthText">Enter a password to check strength</p>
+                    </div>
+                </div>
+                <div class="col-md-6 mb-4">
+                    <div class="tool-card">
+                        <h4>Threat Level Dashboard</h4>
+                        <div class="threat-level">
+                            <div class="threat-dot" id="threatDot"></div>
+                            <span class="threat-status" id="threatStatus">System Secure</span>
+                        </div>
+                        <p class="mt-3">Real-time security status monitoring</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Signup Section -->
+    <section id="signup" class="signup-section py-5">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-md-6">
+                    <div class="signup-card">
+                        <h3 class="text-center mb-4">Join CyberGuard</h3>
+                        <form id="signupForm">
+                            <div class="mb-3">
+                                <label for="username" class="form-label">Username</label>
+                                <input type="text" class="form-control" id="username" required>
+                            </div>
+                            <div class="mb-3">
+                                <label for="email" class="form-label">Email address</label>
+                                <input type="email" class="form-control" id="email" required>
+                            </div>
+                            <button type="submit" class="btn btn-primary w-100">Create Secure Account</button>
+                        </form>
+                        <p id="formMessage" class="mt-3 text-center"></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="https://cdn.jsdelivr.net/npm/[email protected]/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
